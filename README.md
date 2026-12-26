@@ -174,7 +174,9 @@ Current Status :
 
 Things to do:
  Fix belt path for the EVA3.0 Tool head
- upload files to printables/thingiverse.
+ upload files of eva3 build to printables/thingiverse.
+ Trident Conversion?
+ VZbot Conversion?
  Enclosure???
  New Board??
  New Bed??
