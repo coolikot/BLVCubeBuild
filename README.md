@@ -113,21 +113,21 @@ Additional Print Parts:
 LCD: https://www.printables.com/model/189754-ender-5-rotatable-lcd-holder-with-lcd-cover/files
 
 
-Things left to do.
+Things left to do (Build Phase1) 
 ***Wiring harness to be done (2meter)
-1.) Fans:
+1.) Fans:- Done 01/13/2025
 HotEnd Fan
 Fan1
 Fan2
 2.) 5V YSplit for Optical EndSwitch - done 02/24/2023
 3.) Change Thermistor end port connection to 2PIN JST - done 02/24/2023
-4.) BLTouch extender to 5Pin JST 
+4.) BLTouch extender to 5Pin JST - Done 01/13/2025
 5.) Endstop Switches from dupont to 2PIN JST - done 02/24/2023
-6.) Change XYZZ Motor Connectors from Dupont to 6pin JST
+6.) Change XYZZ Motor Connectors from Dupont to 6pin JST - Done 01/13/2025
 
-***Wiring
-***Filament Holder
-***Tuning
+***Wiring- Done 01/13/2025
+***Filament Holder- Done 01/13/2025
+***Tuning - Done 01/13/2025
 ***PANELS?
 
 Design/Find Models for:
@@ -141,8 +141,8 @@ Bed Cable Support
 To Print: 
 LEDs Horizontal : https://www.thingiverse.com/thing:3675107
 LEDs Vertical : https://www.thingiverse.com/thing:3581540
-Spool Holder : https://www.thingiverse.com/thing:4772137/files
-Mobo Mount : https://www.printables.com/model/360257-bigtreetech-skr-mini-e3-v3-holder
+DONE : Spool Holder : https://www.thingiverse.com/thing:4772137/files
+DONE : Mobo Mount : https://www.printables.com/model/360257-bigtreetech-skr-mini-e3-v3-holder
 
 Remix Files: 
 PSU Mount : https://www.thingiverse.com/thing:3080538
@@ -151,11 +151,42 @@ Z Endstop : https://www.thingiverse.com/thing:2512807/files
 Bed Knob : https://www.thingiverse.com/thing:4766542
 
 
+01/13/2025 : Did scheduled maintenanced added the following
+ -Filament Runout Sensor = https://www.printables.com/model/389504-ercf-smart-filament-motion-sensor/comments
+ -added Hula Feet for and remixed a mount for BLV : https://www.printables.com/model/873633-hula-v10-anti-vibration-feet-for-prusa-mk34-core-o
+ -Added built in eibos filament dryer
+ -Changed over to klipper:
+  <img width="800" height="451" alt="5863d1de-d213-4ff1-9dd3-45e994df1398" src="https://github.com/user-attachments/assets/832dedb4-be16-4473-b58d-e8bfa1f9b8ba" />
+01/21/2025 : FRS doing it's magic on a 51Hr print
+<img width="800" height="451" alt="24500ad4-b3cc-42ea-a170-f96f023793b4" src="https://github.com/user-attachments/assets/cefb8d6e-5c20-461a-bca7-a185f7e274a8" />
+01/26/2025 : Added custom CNC'd Lower Front Brace
+<img width="4032" height="3024" alt="IMG_3787" src="https://github.com/user-attachments/assets/86aa6c09-cf50-44e0-bfd5-a5b343365f7a" />
+Contemplating on which new tool head I should use. Eventually used EVA3.0
+<img width="4032" height="3024" alt="IMG_3684" src="https://github.com/user-attachments/assets/d06f410b-3951-4858-acd1-10b7f8e7570d" />
+02/17/2025 : Installed CF Tube X Axis and New EVA3.0 tool head (Ps the belth path for the front mount of this tool head is incorrect. I observed some belt grinding after a while 
+<img width="3024" height="4032" alt="IMG_4382" src="https://github.com/user-attachments/assets/7755e6e7-48fa-4833-aaaf-31bb85ee406e" />
+Lost a few Y movements but not print volume on EVA3.0 as the part cooling ducts are wider and thicker
+12/01/2026 : Added a purge bucket and nozzle wiper. 
 
-To add: Built in eibos filament dryer.
+Current Status : 
+ Currently thinking if should do Filament Cutter route and use my ERCF or just do Lineux Toolchanger/Hotend Changer. 
+ Running Over 2000hrs with consistent quality the build is running great but the lack of support is kind of a bummer
 
+Things to do:
+ Fix belt path for the EVA3.0 Tool head
+ upload files to printables/thingiverse.
+ Enclosure???
+ New Board??
+ New Bed??
+ Triple Z??
+ New Motors??
+ New Toolheads??
+ Decide between toolchanger/hotend changer
+ 
 Sources: 
 https://www.ifixit.com/Device/BLV_MGN_Cube by armysolo in discord
 https://www.blvprojects.com/blv-mgn-cube-3d-printer
-
+https://github.com/3dfiyMyLife/Lineux-Toolchanger
+https://github.com/3dfiyMyLife/Lineux-Hotswap
+ 
 </pre>
