@@ -173,14 +173,14 @@ Current Status :
  Running Over 2000hrs with consistent quality the build is running great but the lack of support is kind of a bummer
 
 Things to do:
- Fix belt path for the EVA3.0 Tool head
- upload files of eva3 build to printables/thingiverse.
+ Fix belt path for the EVA3.0 Tool head = Done 12/29/2026 
+ upload files of eva3 build to printables/thingiverse. = Done 12/29/2026 https://www.thingiverse.com/thing:7461168;https://www.printables.com/model/1986202-blv-mgn-cube-eva3-remix
+ Triple Z??
  Trident Conversion?
  VZbot Conversion?
  Enclosure???
  New Board??
  New Bed??
- Triple Z??
  New Motors??
  New Toolheads??
  Decide between toolchanger/hotend changer
