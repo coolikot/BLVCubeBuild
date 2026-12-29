@@ -168,6 +168,17 @@ Contemplating on which new tool head I should use. Eventually used EVA3.0
 Lost a few Y movements but not print volume on EVA3.0 as the part cooling ducts are wider and thicker
 12/01/2026 : Added a purge bucket and nozzle wiper. 
 
+
+12/29/2026 : Working on the Triple Z design with inspiration from Voron Trident using GE5C bearings I've added a moddified WobbleX ring which I call WobbleSandwich to assist with binding. But I also have a non wobble Sandwich design.
+ <img width="894" height="703" alt="image" src="https://github.com/user-attachments/assets/be695d0d-a6ae-43b9-98f0-bee7a2468b36" />
+
+ WobbleSandwich a selfContained WobbleX(Remix from WobbleRings) which should not explode when you're doing maintenance. 
+ <img width="581" height="611" alt="image" src="https://github.com/user-attachments/assets/1f036828-8288-49cc-9b02-1d546e0cc109" />
+
+Non WobbleSandwich Design
+ <img width="815" height="666" alt="image" src="https://github.com/user-attachments/assets/0c006c2c-ddb1-45c9-a0f1-23019315144f" />
+
+ 
 Current Status : 
  Currently thinking if should do Filament Cutter route and use my ERCF or just do Lineux Toolchanger/Hotend Changer. 
  Running Over 2000hrs with consistent quality the build is running great but the lack of support is kind of a bummer
